@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.minlish.app-mergeDebugResources-64:/values-v24/values-v24.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\ADMIN\\.gradle\\caches\\8.10\\transforms\\6992fcaf8043c56986dafd5eaf966e48\\transformed\\appcompat-1.6.1\\res\\values-v24\\values-v24.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,212",
+                        "endColumns": "156,134",
+                        "endOffsets": "207,342"
+                    }
+                }
+            ]
+        }
+    ]
+}
